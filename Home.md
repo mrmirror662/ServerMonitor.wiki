@@ -1,3 +1,4 @@
-# Welcome to the ServerMonitor wiki!
-## UI
+# **Welcome to the Server Monitor wiki!**
+## **UI**
 ![](https://github.com/mrmirror662/ServerMonitor/blob/main/wiki/c.png)
+### Use add ip to add ips to search list , use ping servers to ping all the ip address
